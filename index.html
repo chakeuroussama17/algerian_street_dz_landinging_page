@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Street Football DZ — كرة الشارع</title>
+  <meta name="description" content="Build your team, challenge the neighbourhood, and climb Algeria's street-football league. Post games, pick opponents, track results — Street Football DZ." />
+
+  <!-- Open Graph (social sharing) -->
+  <meta property="og:title" content="Street Football DZ — كرة الشارع" />
+  <meta property="og:description" content="Build your team. Challenge the neighbourhood. Climb the Algerian league." />
+  <meta property="og:image" content="pictures/og_image.png" />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/png" href="pictures/favicon.png" />
+
+  <!-- Fonts (same family as the app) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind (Play CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#0A0E0C',
+            ink2: '#0F1512',
+            green: '#00C75A',
+            red: '#E5383B',
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="bg-ink text-white font-body antialiased overflow-x-hidden">
+
+  <!-- Floating gradient blobs (background ambience) -->
+  <div class="blob blob--green"></div>
+  <div class="blob blob--red"></div>
+  <div class="grain"></div>
+
+  <!-- ══════════ NAV ══════════ -->
+  <header class="fixed top-0 inset-x-0 z-50">
+    <nav class="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2">
+        <img class="ph h-9 w-9 rounded-lg object-contain" src="pictures/app_icon.png"
+             alt="Street Football DZ" data-ratio="1/1" data-mini
+             data-ph="LOGO ICON (app_icon.png) — square, transparent" onerror="placeholder(this)">
+        <span class="font-display font-extrabold text-lg tracking-tight gradient-text">Street Football DZ</span>
+      </a>
+      <!-- Opens the live web app (the game) -->
+      <a href="https://chakeuroussama17.github.io/street_football_dz/" class="btn-grad text-sm px-5 py-2.5 rounded-full font-display font-bold">Play Now</a>
+    </nav>
+  </header>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section id="top" class="relative min-h-screen flex items-center pt-28 pb-16">
+    <img class="ph hero-bg" src="pictures/hero_bg.jpg" alt="" data-ratio="16/9"
+         data-ph="HERO PHOTO (hero_bg.jpg) — street/neighbourhood football match in Algeria, dusk, energetic & moody. Landscape ≥1920px."
+         onerror="placeholder(this)">
+    <div class="hero-veil"></div>
+
+    <div class="relative z-10 mx-auto max-w-7xl px-6 grid lg:grid-cols-2 gap-12 items-center w-full">
+      <!-- Left: copy -->
+      <div>
+        <span class="chip">⚽ كرة الشارع · الطريقة الجزائرية</span>
+        <h1 class="mt-5 font-display font-extrabold leading-[0.95] text-5xl sm:text-6xl xl:text-7xl">
+          Build your team.<br><span class="gradient-text">Rule the street.</span>
+        </h1>
+        <p class="mt-6 text-white/85 text-lg max-w-md">
+          Create your squad, post a game, and let teams challenge you — pick your opponent and climb Algeria's street-football league. Your wilaya's pitch, in your pocket.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <!-- Primary CTA → straight into the live web app (the game) -->
+          <a href="https://chakeuroussama17.github.io/street_football_dz/" class="btn-grad px-7 py-3.5 rounded-full font-display font-bold">Play Now</a>
+          <a href="#how" class="btn-ghost px-7 py-3.5 rounded-full font-display font-bold">How it works</a>
+        </div>
+        <!-- Stats strip -->
+        <div class="mt-12 flex gap-8">
+          <div><div class="stat gradient-text" data-count="58">58</div><div class="stat-label">Wilayas</div></div>
+          <div><div class="stat gradient-text" data-count="120">120+</div><div class="stat-label">Teams</div></div>
+          <div><div class="stat gradient-text" data-count="300">300+</div><div class="stat-label">Games</div></div>
+        </div>
+        <p class="mt-2 text-[11px] text-white/30">↑ replace with real numbers when you have them</p>
+      </div>
+
+      <!-- Right: 3D phone -->
+      <div class="flex justify-center lg:justify-end">
+        <div class="phone tilt" data-tilt>
+          <div class="phone-notch"></div>
+          <div class="screen-intro"></div>
+          <img class="ph phone-screen" src="pictures/home.png" alt="Home screen"
+               data-ratio="9/19.5"
+               data-ph="SCREENSHOT — home.png (Find a Game feed, DARK mode)"
+               onerror="placeholder(this)">
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue">scroll ↓</div>
+  </section>
+
+  <!-- ══════════ HOW IT WORKS ══════════ -->
+  <section id="how" class="relative py-28">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="text-center max-w-2xl mx-auto" data-reveal>
+        <span class="chip">How it works</span>
+        <h2 class="mt-4 font-display font-extrabold text-4xl sm:text-5xl">Three steps to kick-off</h2>
+      </div>
+
+      <div class="mt-16 grid md:grid-cols-3 gap-8">
+        <!-- Step 1 -->
+        <div class="step" data-reveal>
+          <div class="step-num">01</div>
+          <div class="phone phone--sm tilt" data-tilt>
+            <img class="ph phone-screen" src="pictures/team.png" alt="Create or join a team"
+                 data-ratio="9/19.5"
+                 data-ph="SCREENSHOT — team.png (create team / join with a code)"
+                 onerror="placeholder(this)">
+          </div>
+          <h3 class="step-title">Create or join a team</h3>
+          <p class="step-text">Start a squad as captain, or join your friends with a team code. Be in as many teams as you like.</p>
+        </div>
+        <!-- Step 2 -->
+        <div class="step" data-reveal>
+          <div class="step-num">02</div>
+          <div class="phone phone--sm tilt" data-tilt>
+            <img class="ph phone-screen" src="pictures/game_detail.png" alt="Post or find a game"
+                 data-ratio="9/19.5"
+                 data-ph="SCREENSHOT — game_detail.png (game with map location + Place a bid)"
+                 onerror="placeholder(this)">
+          </div>
+          <h3 class="step-title">Post or find a game</h3>
+          <p class="step-text">Captains post games on the map; teams send a bid to play. The host picks the opponent.</p>
+        </div>
+        <!-- Step 3 -->
+        <div class="step" data-reveal>
+          <div class="step-num">03</div>
+          <div class="phone phone--sm tilt" data-tilt>
+            <img class="ph phone-screen" src="pictures/celebrate.jpg" alt="Play and climb"
+                 data-ratio="9/19.5"
+                 data-ph="PHOTO — celebrate.jpg (team celebrating on a real pitch). Portrait crop."
+                 onerror="placeholder(this)">
+          </div>
+          <h3 class="step-title">Play &amp; climb the league</h3>
+          <p class="step-text">Record the result, rate your opponent, and rise up the Algerian league standings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FEATURES ══════════ -->
+  <section id="features" class="relative py-28">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="text-center max-w-2xl mx-auto" data-reveal>
+        <span class="chip">Built for the neighbourhood</span>
+        <h2 class="mt-4 font-display font-extrabold text-4xl sm:text-5xl">More than a pick-up game</h2>
+      </div>
+
+      <div class="mt-16 grid lg:grid-cols-2 gap-6">
+        <!-- Big feature: league -->
+        <div class="feature feature--tall" data-reveal>
+          <div class="feature-copy">
+            <h3 class="feature-title">Climb the <span class="gradient-text">Algerian league</span></h3>
+            <p class="feature-text">Every win, draw and loss counts. Teams are ranked by points across all 58 wilayas — top your area, then the country.</p>
+          </div>
+          <div class="phone phone--sm tilt mx-auto mt-6" data-tilt>
+            <img class="ph phone-screen" src="pictures/league.png" alt="League standings"
+                 data-ratio="9/19.5"
+                 data-ph="SCREENSHOT — league.png (team standings table)"
+                 onerror="placeholder(this)">
+          </div>
+        </div>
+
+        <div class="grid gap-6">
+          <!-- Ratings -->
+          <div class="feature feature--row" data-reveal>
+            <div class="feature-copy">
+              <h3 class="feature-title">Team <span class="gradient-text">ratings &amp; reviews</span></h3>
+              <p class="feature-text">After each game, rate the host. Reviews show on every game they post — so you know who you're playing.</p>
+            </div>
+            <div class="phone phone--xs tilt" data-tilt>
+              <img class="ph phone-screen" src="pictures/reviews.png" alt="Reviews"
+                   data-ratio="9/19.5"
+                   data-ph="SCREENSHOT — reviews.png (stars + comments)"
+                   onerror="placeholder(this)">
+            </div>
+          </div>
+          <!-- Map -->
+          <div class="feature feature--row" data-reveal>
+            <div class="feature-copy">
+              <h3 class="feature-title">Pin the pitch <span class="gradient-text">on the map</span></h3>
+              <p class="feature-text">Set the exact field on a map when you post a game — opponents tap to open it in Maps and find the spot.</p>
+            </div>
+            <div class="phone phone--xs tilt" data-tilt>
+              <img class="ph phone-screen" src="pictures/map.png" alt="Map location"
+                   data-ratio="9/19.5"
+                   data-ph="SCREENSHOT — map.png (location picker)"
+                   onerror="placeholder(this)">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Small features row -->
+      <div class="mt-6 grid sm:grid-cols-3 gap-6">
+        <div class="mini" data-reveal>
+          <div class="mini-icon">🌍</div>
+          <h4 class="mini-title">Arabic &amp; French</h4>
+          <p class="mini-text">Full RTL Arabic by default, with French on tap — your language, your way.</p>
+        </div>
+        <div class="mini" data-reveal>
+          <div class="mini-icon">🛡️</div>
+          <h4 class="mini-title">Captain controls</h4>
+          <p class="mini-text">Manage your squad, pick opponents, and remove players — you run the team.</p>
+        </div>
+        <div class="mini" data-reveal>
+          <div class="mini-icon">⏱️</div>
+          <h4 class="mini-title">Fair results</h4>
+          <p class="mini-text">Scores lock after a short edit window, and unplayed games auto-settle — no funny business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOR CAPTAINS ══════════ -->
+  <section id="captains" class="relative py-28">
+    <div class="mx-auto max-w-7xl px-6 grid lg:grid-cols-2 gap-12 items-center">
+      <div class="order-2 lg:order-1 flex justify-center" data-reveal>
+        <div class="phone tilt" data-tilt>
+          <div class="phone-notch"></div>
+          <img class="ph phone-screen" src="pictures/create_game.png" alt="Post a game"
+               data-ratio="9/19.5"
+               data-ph="SCREENSHOT — create_game.png (post a game: format, map, time)"
+               onerror="placeholder(this)">
+        </div>
+      </div>
+      <div class="order-1 lg:order-2" data-reveal>
+        <span class="chip">For captains</span>
+        <h2 class="mt-4 font-display font-extrabold text-4xl sm:text-5xl">Post a game. <span class="gradient-text">Pick who plays.</span></h2>
+        <p class="mt-5 text-white/70 text-lg max-w-md">
+          Set the format, time and exact location, then review the teams that bid and choose your opponent. You're in control from kick-off to final whistle.
+        </p>
+        <ul class="mt-6 space-y-3 text-white/80">
+          <li class="check">Post 5/7/9/11-a-side games on the map</li>
+          <li class="check">Review bids and pick the best opponent</li>
+          <li class="check">Enter the result and climb the standings</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ CTA ══════════ -->
+  <section id="play" class="relative py-28">
+    <div class="mx-auto max-w-5xl px-6">
+      <div class="cta text-center" data-reveal>
+        <h2 class="font-display font-extrabold text-4xl sm:text-5xl">Ready to ball?</h2>
+        <p class="mt-4 text-white/70 max-w-md mx-auto">Open Street Football DZ in your browser — works on any phone, no install needed.</p>
+        <div class="mt-8 flex justify-center">
+          <a href="https://chakeuroussama17.github.io/street_football_dz/" class="btn-grad px-9 py-4 rounded-full font-display font-bold text-lg">Play Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="relative border-t border-white/10 py-12">
+    <div class="mx-auto max-w-7xl px-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-2">
+        <img class="ph h-8 w-8 rounded-lg object-contain" src="pictures/app_icon.png" alt=""
+             data-ratio="1/1" data-mini data-ph="ICON" onerror="placeholder(this)">
+        <span class="font-display font-bold gradient-text">Street Football DZ</span>
+      </div>
+      <p class="text-white/40 text-sm">© 2026 Street Football DZ · كرة الشارع</p>
+      <div class="flex gap-4 text-white/60">
+        <a href="#" class="hover:text-white transition">Instagram</a>
+        <a href="#" class="hover:text-white transition">TikTok</a>
+        <a href="#" class="hover:text-white transition">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
