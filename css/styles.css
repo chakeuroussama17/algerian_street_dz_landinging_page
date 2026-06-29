@@ -186,10 +186,10 @@ header.scrolled { background: rgba(10,14,12,.8); backdrop-filter: blur(12px); bo
 .mini-title { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 18px; margin-top: 12px; }
 .mini-text { color: rgba(255,255,255,.6); font-size: 14px; margin-top: 6px; }
 
-/* Checklist ------------------------------------------------------------- */
-.check { position: relative; padding-left: 30px; }
+/* Checklist (direction-aware: works in both LTR and RTL) ---------------- */
+.check { position: relative; padding-inline-start: 30px; }
 .check::before {
-  content: "✓"; position: absolute; left: 0; top: 0;
+  content: "✓"; position: absolute; inset-inline-start: 0; top: 0;
   width: 20px; height: 20px; border-radius: 50%;
   background: var(--grad); color: #fff; font-size: 12px;
   display: grid; place-items: center; font-weight: 700;
@@ -230,4 +230,36 @@ header.scrolled { background: rgba(10,14,12,.8); backdrop-filter: blur(12px); bo
   [data-reveal] { opacity: 1 !important; transform: none !important; }
   .scroll-cue, .blob { animation: none; }
   .screen-intro { display: none; }
+}
+
+/* Arabic typography (applied when the page is in Arabic) ----------------- */
+html[lang="ar"],
+html[lang="ar"] .font-display,
+html[lang="ar"] .font-body,
+html[lang="ar"] .stat,
+html[lang="ar"] .step-title,
+html[lang="ar"] .feature-title,
+html[lang="ar"] .mini-title {
+  font-family: 'Cairo', sans-serif;
+}
+/* Headlines stay bold/tight in Arabic too */
+html[lang="ar"] h1, html[lang="ar"] h2 { letter-spacing: 0; }
+
+/* Language switcher ----------------------------------------------------- */
+.lang-switch { background: rgba(255,255,255,.05); }
+.lang-btn {
+  color: rgba(255,255,255,.7);
+  background: transparent;
+  transition: background .2s ease, color .2s ease;
+  cursor: pointer;
+  border: 0;
+  line-height: 1;
+}
+.lang-btn:hover { color: #fff; }
+.lang-btn.active { background: var(--grad); color: #fff; }
+
+/* Mobile niceties ------------------------------------------------------- */
+@media (max-width: 400px) {
+  .phone { width: 240px; }
+  .phone--sm { width: 200px; }
 }
